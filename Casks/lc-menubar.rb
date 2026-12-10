@@ -1,6 +1,6 @@
 cask "lc-menubar" do
-  version "0.1.20"
-  sha256 "eebc04fde79ea4ce492ef37a0395d1e34dcb40e5470f6afdb1d0eaead37fd7b3"
+  version "0.1.21"
+  sha256 "63cc816fbebded4107428d1e4e6fa3b1df8f914cdc8cc2577669f42c7ec2330b"
 
   url "https://github.com/mstaack/lc-menubar/releases/download/v#{version}/lc-menubar-#{version}-macos-universal.zip"
   name "LC Menubar"
